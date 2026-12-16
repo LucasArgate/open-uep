@@ -32,6 +32,7 @@ Não é um "sistema de notas": é um protocolo que devolve o tempo do professor 
 
 - [Manifest (visão geral)](./manifest/README.md)
 - [Abstract](./manifest/ABSTRACT.md) — manifesto fundador (PT)
+- [Evidências e Alinhamento Institucional](./evidencias/README.md) — referências externas e alinhamento de Estado (EV-001 G20 Miami 2026)
 
 Visão completa e relações: [GovOS](https://github.com/LucasArgate/uhp/tree/main/docs/govos) · [UEP (visão)](https://github.com/LucasArgate/uhp/blob/main/docs/govos/uep.md).
 
